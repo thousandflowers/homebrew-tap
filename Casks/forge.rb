@@ -13,8 +13,7 @@ cask "forge" do
   version "0.3.2"
   sha256 "84e00a944b829ee3cb6cf14ae7bf6f3db1597a8219a1b2fde01ada24ddab3d85"
 
-  url "https://github.com/thousandflowers/Forge/releases/download/v#{version}/Forge-#{version}.dmg",
-      verified: "github.com/thousandflowers/Forge/"
+  url "https://github.com/thousandflowers/Forge/releases/download/v#{version}/Forge-#{version}.dmg"
   name "Forge"
   desc "File converter that works from a file's name"
   homepage "https://github.com/thousandflowers/Forge"
